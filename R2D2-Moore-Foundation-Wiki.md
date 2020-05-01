@@ -2,7 +2,7 @@
 
 ### Activities:
 
-* Develop an [initial list (i.e. Data Dictionary)](./Data_Dictionary) of COVID-19 data elements. 
+* Develop an [initial list (i.e. Data Dictionary)](./R2D2-Data-Dictionary) of COVID-19 data elements. 
 
 * Cross-institutional forms for requestors to submit queries will be designed and implemented.
 
