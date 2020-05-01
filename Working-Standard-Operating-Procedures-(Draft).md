@@ -8,3 +8,4 @@
 1. All sites complete queries
 1. Responses are posted to (REDCap? GitHub? Email?)
 1. Release
+![](https://docs.google.com/drawings/d/e/2PACX-1vS6jF7m0tQUlD7yurhs-w4_in-N6DBB7VECzMlAK6J363tppbRdGnhzymOUhNoripD1J2hZMLuKQIkl/pub?w=960&h=720)
