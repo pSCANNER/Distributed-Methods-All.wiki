@@ -1,4 +1,4 @@
-## Output 1: 
+## Output 1
 Rapid deployment of a cross-institutional, EHR-based COVID-19 focused data warehouse that is capable of responding to complex cross-institutional queries.
 
 ### Activities:
