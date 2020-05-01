@@ -7,7 +7,7 @@
 * Cross-institutional forms for requestors to submit queries will be designed and implemented.
 
 * Transform local data at each site into the common data model for the COVID-19 data elements. 
- * Write [standard operating procedures](./SOPs) and amend approved local IRB protocols as necessary. 
+ * Write [standard operating procedures](./Working-Standard-Operating-Procedures-(Draft)) and amend approved local IRB protocols as necessary. 
  * Send broad communication (via email and web portal) to inform participating institutions about the availability of the resource, data dictionary and process for submitting requests.
 
 * Network able to answer simple cross-institutional queries.
